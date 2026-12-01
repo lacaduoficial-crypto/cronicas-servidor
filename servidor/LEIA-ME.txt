@@ -1,0 +1,22 @@
+CRÔNICAS DE UM REINO - SERVIDOR (jogo + multijogador no mesmo endereço)
+
+O jogo (index.html) e as salas multijogador rodam juntos no server.js.
+Quem abrir o endereço do servidor no celular joga direto, e o botão "Online" já conecta sozinho.
+
+OPÇÃO 1 - Wi-Fi de casa (PC com Node.js 18+ instalado)
+  1. Coloque os 3 arquivos (server.js, package.json, index.html) numa pasta.
+  2. Nessa pasta, rode:  node server.js
+  3. Descubra o IP do PC (ex.: 192.168.0.10) e abra no celular: http://192.168.0.10:8080
+
+OPÇÃO 2 - Internet (ex.: Render.com, plano grátis)
+  1. Suba os 3 arquivos para um repositório no GitHub.
+  2. No Render: New > Web Service > escolha o repositório.
+     Build Command: (vazio)    Start Command: node server.js
+  3. Abra o endereço https://SEU-APP.onrender.com no celular e use "Adicionar à tela inicial".
+  Obs.: no plano grátis o servidor "dorme" sem uso e demora ~1 min para acordar.
+
+SAVES COMPARTILHADOS: o botão Online abre a aba "Mundos compartilhados" (5 saves só do multijogador).
+Os Slots 1 a 3 (mundos privados) nunca são usados online. Dá para copiar um personagem privado para um slot compartilhado.
+
+MUNDOS SALVOS: o jogo guarda até 8 mundos de salas no próprio aparelho
+(tela de salas > M "Meus mundos"). Dá para retomar o mesmo mundo mesmo depois de sair.
